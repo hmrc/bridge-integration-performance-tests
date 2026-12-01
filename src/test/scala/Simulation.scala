@@ -70,7 +70,7 @@ class Simulation extends PerformanceTestRunner {
 //      .headers(requestHeaders)
 //      .check(status.is(200))
 
-  //TODO Commented out as the endpoint is not working
+  // TODO Commented out as the endpoint is not working
 //  setup("propertyAssessment", "Property Assessment call") withRequests
 //    http("PropertyAssessment")
 //      .post(s"$baseUrl/bridge-integration/property-assessment/123456789567/assessment/27399688000")
@@ -88,7 +88,7 @@ class Simulation extends PerformanceTestRunner {
       .get(s"$baseUrl/bridge-integration/search?postcode=SY231NZ&listType=CVW&page=1&page_size=5&councilTaxBand=D")
       .check(status.in(200))
 
-  //TODO commented out due to not working will be fixed in a later ticket
+  // TODO commented out due to not working will be fixed in a later ticket
 //  setup("searchFMBRPostcode", "Search FMBR Postcode Call") withRequests
 //    http("searchFMBRPostcode")
 //      .get(s"$baseUrl/bridge-integration/search?postcode=SY231NZ&listType=FBR")
@@ -96,7 +96,7 @@ class Simulation extends PerformanceTestRunner {
 
   setup("explore", "Explore call") withRequests
     http("Explore")
-      .get(s"$baseUrl/bridge-integration/explore")
+      .get(s"$baseUrl/bridge-integration/explore/92FDEEA-8278-4EC5-870E-19C15030D007/CVW")
       .headers(requestHeaders)
       .check(status.in(200, 400, 404, 502, 500))
 
