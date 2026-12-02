@@ -20,7 +20,7 @@ import play.api.libs.json.Json
 
 object Payloads {
 
-  val  enquiryRequestJson : String =
+  val enquiryRequestJson: String =
     """{
       |"submissionId" : "12345",
       |"submission_date" : "20261012T000000Z",
