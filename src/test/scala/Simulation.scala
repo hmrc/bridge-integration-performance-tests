@@ -88,11 +88,11 @@ class Simulation extends PerformanceTestRunner {
       .get(s"$baseUrl/bridge-integration/search?postcode=SY231NZ&listType=CVW&page=1&page_size=5&councilTaxBand=D")
       .check(status.in(200))
 
-  // TODO commented out due to not working will be fixed in a later ticket
-//  setup("searchFMBRPostcode", "Search FMBR Postcode Call") withRequests
-//    http("searchFMBRPostcode")
-//      .get(s"$baseUrl/bridge-integration/search?postcode=SY231NZ&listType=FBR")
-//      .check(status.in(200))
+
+  setup("searchFMBRPostcode", "Search FMBR Postcode Call") withRequests
+    http("searchFMBRPostcode")
+      .get(s"$baseUrl/bridge-integration/search?postcode=SY231NZ&listType=FBR")
+      .check(status.in(200))
 
   setup("explore", "Explore call") withRequests
     http("Explore")
